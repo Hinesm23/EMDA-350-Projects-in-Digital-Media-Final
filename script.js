@@ -36,13 +36,45 @@ const photoSets = [
 
 // STOP TITLES AND STORIES — edit these when ready.
 // Edit these sample stops as you photograph real places in your community.
+
 const stops = [
-  { category: 'PLACES', title: 'The places we share', description: 'Community spaces shape the way we connect. This stop will feature photographs and a short story about a gathering place.', icon: '⌂', color: '#b3c5b8' },
-  { category: 'BUSINESSES', title: 'The local favorites', description: 'Behind every storefront is a story. I want to photograph the people and details that give small businesses their personality.', icon: '▤', color: '#b4b8a3' },
-  { category: 'NATURE', title: 'A quiet moment outside', description: 'Sometimes the landscape says enough on its own. This stop will look at nature, natural light, and familiar views.', icon: '☼', color: '#a8bda4' },
-  { category: 'EVERYDAY LIFE', title: 'Little things worth noticing', description: 'The most ordinary moments can tell us the most about a place — a sidewalk, a shadow, or a passing interaction.', icon: '◌', color: '#b9b0a5' },
-  { category: 'PEOPLE', title: 'The people behind the place', description: 'Portraits and personal details can show the human side of a community. I plan to ask permission before photographing people.', icon: '♡', color: '#c5ac9d' }
+  {
+    category: 'PLACES',
+    title: 'A community built around the railroad',
+    description: 'Dunsmuir has a rich railroad history that continues to shape its identity today. Incorporated in 1906, the town became an important stop for steam locomotives traveling through the mountains of Northern California. Its historic buildings, railroad tracks, and shared community spaces offer a glimpse into the past and the generations that helped build this town.',
+    icon: '⌂',
+    color: '#b3c5b8'
+  },
+  {
+    category: 'BUSINESSES',
+    title: 'Discovering local favorites',
+    description: 'The small businesses of Dunsmuir and Castella are part of what makes this area so special. From local restaurants and unique shops to familiar gathering places, these businesses bring character and personality to the community. They offer visitors an opportunity to experience small-town life beyond the interstate.',
+    icon: '▤',
+    color: '#b4b8a3'
+  },
+  {
+    category: 'NATURE',
+    title: 'Surrounded by natural beauty',
+    description: 'The Sacramento River, surrounding forests, waterfalls, and towering granite formations of Castle Crags create a remarkable natural landscape. Whether spending time fishing, hiking, camping, or simply enjoying the scenery, there are countless ways to connect with the outdoors and appreciate the beauty of Northern California.',
+    icon: '☼',
+    color: '#a8bda4'
+  },
+  {
+    category: 'EVERYDAY LIFE',
+    title: 'The beauty in everyday moments',
+    description: 'Life in a small community offers a different pace. Familiar streets, passing trains, quiet mornings, and simple everyday routines all contribute to the character of Dunsmuir and Castella. Through photography, I wanted to highlight the details that are easy to overlook but meaningful to those who call this area home.',
+    icon: '◌',
+    color: '#b9b0a5'
+  },
+  {
+    category: 'PEOPLE',
+    title: 'The heart of the community',
+    description: 'Beyond the history and beautiful landscapes, it is the people who give a community its identity. Local residents, business owners, families, and the connections they share help preserve the welcoming character of these small towns. This collection celebrates the human side of the community and the importance of belonging.',
+    icon: '♡',
+    color: '#c5ac9d'
+  }
 ];
+
 let selected = 0;
 let photoIndex = 0;
 let renderVersion = 0;
