@@ -37,6 +37,7 @@ const photoSets = [
 // STOP TITLES AND STORIES — edit these when ready.
 // Edit these sample stops as you photograph real places in your community.
 
+
 const stops = [
   {
     category: 'PLACES',
@@ -74,6 +75,7 @@ const stops = [
     color: '#c5ac9d'
   }
 ];
+
 
 let selected = 0;
 let photoIndex = 0;
