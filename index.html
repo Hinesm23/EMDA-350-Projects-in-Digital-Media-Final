@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4efe6" />
+  <title>My Community Through a Lens — Mari Hines</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="My Community Through a Lens home"><span class="mark">◉</span> THROUGH A LENS</a>
+    <nav aria-label="Main navigation"><a href="#about">The project</a><a href="#explore">Explore</a><a href="#gallery">Photo stories</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A PHOTOGRAPHY PROJECT BY MARI HINES</div>
+        <h1>Every place has<br>a <em>story.</em></h1>
+        <p>Looking a little closer at the people, places, and everyday moments that make a community feel like home.</p>
+        <a class="primary-button" href="#explore">Explore the community <span aria-hidden="true">↗</span></a>
+        <div class="hero-caption">MY COMMUNITY THROUGH A LENS <span>·</span> EMDA 350</div>
+      </div>
+      <!-- IMAGE PLACEHOLDER: Hero photo — edit imageSettings in script.js -->
+      <div class="hero-art" id="heroArtwork" role="img" aria-label="Decorative illustration of an instant-film photograph frame with a landscape and a rising sun">
+        <div class="art-sun"></div><div class="art-hill hill-one"></div><div class="art-hill hill-two"></div>
+        <div class="photo-frame"><span>THE BEAUTY IN THE EVERYDAY</span></div>
+        <div class="art-stamp">A CLOSER<br>LOOK ↗</div>
+      </div>
+    </section>
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / THE IDEA</div>
+      <div><h2>More than a photo gallery.</h2><p>This project is about noticing what we usually walk past. Through photography, I want to capture local businesses, shared spaces, nature, and ordinary moments — then bring those images together into a digital tour of my community.</p><p>Each stop on the map will eventually lead to real photographs and a short story about why that place matters.</p><div class="small-note"><span class="dot"></span> Work in progress · Photos and locations are placeholders for now</div></div>
+    </section>
+    <section class="explore" id="explore">
+      <div class="section-wrap explore-head"><div><div class="section-kicker">02 / INTERACTIVE TOUR</div><h2>Choose a place.<br><em>Discover a story.</em></h2></div><p>Click a numbered point on this conceptual map to preview the kind of photo stories I plan to create.</p></div>
+      <div class="section-wrap map-layout">
+        <!-- IMAGE PLACEHOLDER: Map — edit imageSettings in script.js -->
+        <div class="map-panel" id="communityMap" aria-label="Illustrated sample map with five clickable stops">
+          <div class="map-label label-top">YOUR COMMUNITY <span>—</span> A PHOTO WALK</div>
+          <div class="road road-a"></div><div class="road road-b"></div><div class="road road-c"></div>
+          <div class="map-park park-one"></div><div class="map-park park-two"></div><div class="map-water"></div>
+          <span class="map-place p-one">NEIGHBORHOOD</span><span class="map-place p-two">MAIN STREET</span><span class="map-place p-three">THE PARK</span>
+          <button class="map-pin active" style="--x:27%;--y:32%" data-stop="0" aria-label="View stop 1: Local spaces" aria-pressed="true">1</button>
+          <button class="map-pin" style="--x:62%;--y:27%" data-stop="1" aria-label="View stop 2: Small businesses" aria-pressed="false">2</button>
+          <button class="map-pin" style="--x:75%;--y:62%" data-stop="2" aria-label="View stop 3: Nature" aria-pressed="false">3</button>
+          <button class="map-pin" style="--x:42%;--y:70%" data-stop="3" aria-label="View stop 4: Everyday moments" aria-pressed="false">4</button>
+          <button class="map-pin" style="--x:18%;--y:75%" data-stop="4" aria-label="View stop 5: People and stories" aria-pressed="false">5</button>
+          <div class="map-footer">ILLUSTRATIVE MAP · NOT ACTUAL LOCATIONS <span>↗ SELECT A STOP</span></div>
+        </div>
+        <article class="stop-card" aria-live="polite">
+          <!-- IMAGE PLACEHOLDER: Stop photos — edit photoSets in script.js -->
+          <div class="stop-gallery" aria-label="Photos for selected stop">
+            <div class="stop-card-image" id="stopImage"><img id="stopPhoto" hidden alt=""><span class="image-placeholder-icon" id="stopIcon">⌂</span><span class="image-placeholder-text" id="photoPlaceholder">YOUR PHOTO HERE</span></div>
+            <div class="photo-controls"><button id="prevPhoto" aria-label="Previous photo">‹</button><span id="photoCounter" aria-live="polite">Photo 1 / 3</span><button id="nextPhoto" aria-label="Next photo">›</button></div>
+            <div id="photoThumbs" class="photo-thumbs" aria-label="Choose a photo"></div>
+            <p id="photoCaption" class="photo-caption"></p>
+          </div>
+          <div class="stop-content"><div class="stop-overline" id="stopNumber">STOP 01 / PLACES</div><h3 id="stopTitle">The places we share</h3><p id="stopText">Community spaces shape the way we connect. This stop will feature photographs and a short story about a gathering place.</p><div class="stop-switch"><button id="prevStop" aria-label="Previous stop">←</button><span id="stopCounter">01 / 05</span><button id="nextStop" aria-label="Next stop">→</button></div></div>
+        </article>
+      </div>
+    </section>
+    <section class="gallery section-wrap" id="gallery">
+      <div class="gallery-head"><div><div class="section-kicker">03 / PHOTO JOURNAL</div><h2>Stories in the making.</h2></div><p>These are starter categories. I’ll replace the sample visuals with my own photographs as the project grows.</p></div>
+      <!-- IMAGE PLACEHOLDER: Four gallery covers — edit imageSettings in script.js -->
+      <div class="gallery-grid">
+        <article class="gallery-card"><div class="gallery-visual visual-people"><span>01</span><strong>PEOPLE</strong></div><div class="gallery-meta"><h3>Faces & connections</h3><p>Portraits and stories of people in the community.</p></div></article>
+        <article class="gallery-card"><div class="gallery-visual visual-business"><span>02</span><strong>BUSINESSES</strong></div><div class="gallery-meta"><h3>Local favorites</h3><p>Small businesses and the details that make them special.</p></div></article>
+        <article class="gallery-card"><div class="gallery-visual visual-nature"><span>03</span><strong>NATURE</strong></div><div class="gallery-meta"><h3>Quiet corners</h3><p>Landscapes, light, and moments of stillness.</p></div></article>
+        <article class="gallery-card"><div class="gallery-visual visual-everyday"><span>04</span><strong>EVERYDAY LIFE</strong></div><div class="gallery-meta"><h3>The in-between</h3><p>Small, often-overlooked details of daily life.</p></div></article>
+      </div>
+    </section>
+    <section class="closing"><div class="section-wrap closing-inner"><span class="section-kicker">STILL IN PROGRESS</span><h2>The best stories are often<br><em>right in front of us.</em></h2><p>This website will grow into a guided visual tour as I photograph, select, and edit images from my community.</p><a href="#home">Back to top ↑</a></div></section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> MARI HINES</span><span>MY COMMUNITY THROUGH A LENS · EMDA 350</span><span>MADE TO NOTICE THE LITTLE THINGS</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
